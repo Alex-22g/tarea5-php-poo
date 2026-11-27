@@ -2,14 +2,15 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Tarea 5 - Inicio</title>
+    <title>Inicio</title>
 </head>
 <body>
-
-    <?php require "menu.php"; ?>
-
-    <h1>Tarea 5: PHP Orientado a Objetos y Formularios</h1>
-    <p>Selecciona una herramienta en el menú superior para comenzar.</p>
-
+    <?php 
+    require "menu.php"; 
+    require_once "funciones_log.php";
+    escribirLog("Visita página", "El usuario ha entrado en Inicio");
+    ?>
+    <h1>Aplicación Web en Pareja</h1>
+    <p>Selecciona una opción del menú superior para comenzar.</p>
 </body>
 </html>
